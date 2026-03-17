@@ -7,7 +7,7 @@ namespace SplitFunction
     {
         static void Main(string[] args)
         {
-            Validate userInput = new Validate();
+            Validate UserInput = new Validate();
             string[] keywords = { "software", "web", "array", "oop", "debugging" };
 
             string[] reponce = {"Software development is the process of designing, building, testing, and maintaining software applications.",
